@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: hsl(210,85%,40%);
+  --color-background-light: hsl(210,12%,97%);
+  --color-background-dark: hsl(210,36%,10%);
+  --color-destructive: hsl(2,64%,58%);
+}

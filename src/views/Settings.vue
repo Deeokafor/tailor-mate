@@ -49,7 +49,7 @@ const handleLogout = () => {
     
     <header class="flex items-center bg-background-light p-4 pb-2 justify-between sticky top-0 z-10">
         
-      <RouterLink to="/" @click="handleBack" class="text-zinc-800 flex size-12 shrink-0 items-center justify-start -ml-2">
+      <RouterLink to="/dashboard" @click="handleBack" class="text-zinc-800 flex size-12 shrink-0 items-center justify-start -ml-2">
         <Icon icon="lucide:arrow-left" />
       </RouterLink>
       <h2 class="text-zinc-900 text-lg font-bold leading-tight tracking-[-0.015em] flex-1 text-center">Settings</h2>

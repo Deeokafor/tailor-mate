@@ -30,7 +30,7 @@ import PrimaryButton from '../components/PrimaryButton.vue';
           Log In
         </RouterLink>
         
-        <RouterLink class="block w-full text-center py-3 px-5 bg-primary/10 text-primary font-bold rounded-lg hover:bg-primary/20 transition duration-300" to="dashboard">
+        <RouterLink class="block w-full text-center py-3 px-5 bg-primary/10 text-primary font-bold rounded-lg hover:bg-primary/20 transition duration-300" to="/login">
           Sign Up
         </RouterLink>
       </div>
@@ -39,9 +39,9 @@ import PrimaryButton from '../components/PrimaryButton.vue';
     <footer class="text-center">
       <p class="text-xs text-gray-500">
         By continuing, you agree to our 
-        <RouterLink class="font-medium text-primary hover:underline" href="#">Terms of Service</RouterLink> 
+        <RouterLink class="font-medium text-primary hover:underline" to="#">Terms of Service</RouterLink> 
         and 
-        <RouterLink class="font-medium text-primary hover:underline" href="#">Privacy Policy</RouterLink>.
+        <RouterLink class="font-medium text-primary hover:underline" to="#">Privacy Policy</RouterLink>.
       </p>
     </footer>
 

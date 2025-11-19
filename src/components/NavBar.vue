@@ -6,15 +6,15 @@
         <span class="text-xs font-medium">Dashboard</span>
       </RouterLink>
       
-      <a class="flex flex-col items-center gap-1 p-2 rounded-lg text-slate-500 hover:text-primary transition-colors" href="#">
+      <RouterLink to="/customers" class="flex flex-col items-center gap-1 p-2 rounded-lg text-slate-500 hover:text-primary transition-colors" href="#">
         <Icon icon="lucide:users" />
         <span class="text-xs font-medium">Customers</span>
-      </a>
+      </RouterLink>
       
-      <a class="flex flex-col items-center gap-1 p-2 rounded-lg text-slate-500 hover:text-primary transition-colors" href="#">
+      <RouterLink to="/settings" class="flex flex-col items-center gap-1 p-2 rounded-lg text-slate-500 hover:text-primary transition-colors" href="#">
         <Icon icon="lucide:settings" />
         <span class="text-xs font-medium">Settings</span>
-      </a>
+      </RouterLink>
     </div>
   </nav>
 </template>

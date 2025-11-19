@@ -60,13 +60,14 @@ const handleSubmit = () => {
             />
           </div>
           <div>
-            <button 
+            <RouterLink 
+              to="/dashboard"
               class="w-full flex justify-center py-3 px-4 border border-transparent rounded-lg shadow-sm text-base font-medium text-white bg-primary hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary" 
               type="submit"
               @click="handleSubmit"
             >
               Continue
-            </button>
+            </RouterLink>
           </div>
         </form>
         

@@ -8,7 +8,7 @@ import AddCustomer from "../views/AddCustomer.vue";
 import Settings from "../views/Settings.vue";
 import EditShopDetails from "../views/EditShopDetails.vue";
 
-
+console.log("Hello");
 
 const routes = [
     {
@@ -55,7 +55,8 @@ const routes = [
 
 const router = createRouter({
     history: createWebHistory(),
-    routes
+    routes,
 })
+
 
 export default router;
